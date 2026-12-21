@@ -1,12 +1,60 @@
-# 💫 About Me:
- Hi, I'm Yash Pandey <br><br> Computer Engineering Student | Backend-focused Developer<br><br>I'm a Computer Engineering student interested in backend engineering, scalable systems, and distributed architecture.<br><br>I enjoy building full-stack applications and exploring how reliable backend systems are designed, built, and scaled.<br><br>-  Currently building **Relay**, an event delivery and webhook infrastructure project.<br>-  Learning **System Design, Backend Engineering, and Distributed Systems**.<br>-  Interested in building reliable APIs, asynchronous processing systems, and scalable applications.<br>-  Working towards becoming a strong Backend / Software Engineer.<br><br>---<br><br>Tech Stack<br><br>Languages<br><br>JavaScript<br>TypeScript<br>Java<br>**Backend & Databases**<br><br>![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)<br>![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)<br>![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)<br>![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)<br>![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)<br><br>**Tools & Technologies**<br><br>![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)<br>![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)<br><br>---<br><br>### Featured Projects<br><br>- **[Parts Big Boss](https://github.com/Yash-01907/Parts-big-boss)** — Full-stack application involving backend services, databases, search, queues, and payment integration.<br>- **[Ecospere](https://github.com/Yash-01907/ecospere)** — Sustainability-focused application.<br>- **Relay** — Multi-tenant event delivery and webhook infrastructure *(currently in development)*.<br><br>---<br><br><br>---<br><br>### Connect<br><br>[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/)<br><br>
+# Hi, I'm Yash Pandey 👋
 
+### Computer Engineering Student | Backend-focused Developer
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=yash-01907&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=yash-01907&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=yash-01907&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I'm a Computer Engineering student interested in backend engineering, scalable systems, and distributed architecture.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I enjoy building full-stack applications and exploring how reliable backend systems are designed, built, and scaled.
+
+-  Currently building **Relay**, an event delivery and webhook infrastructure project.
+-  Learning **System Design, Backend Engineering, and Distributed Systems**.
+-  Interested in building reliable APIs, asynchronous processing systems, and scalable applications.
+-  Working towards becoming a strong Backend / Software Engineer.
+
+---
+
+### Tech Stack
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
+**Backend & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+**Tools & Technologies**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### Featured Projects
+
+- **[Parts Big Boss](https://github.com/Yash-01907/Parts-big-boss)** — Full-stack application involving backend services, databases, search, queues, and payment integration.
+- **[Ecospere](https://github.com/Yash-01907/ecospere)** — Sustainability-focused application.
+- **Relay** — Multi-tenant event delivery and webhook infrastructure *(currently in development)*.
+
+---
+
+### GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Yash-01907&show_icons=true&hide_border=true&theme=transparent" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yash-01907&layout=compact&hide_border=true&theme=transparent" height="165" />
+</p>
+
+---
+
+### Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/yashpandey19/)
+[![GitHub](https://img.shields.io/badge/GitHub-Yash--01907-181717?style=flat-square&logo=github)](https://github.com/Yash-01907)
+

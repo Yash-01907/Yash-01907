@@ -46,9 +46,14 @@ I enjoy building full-stack applications and exploring how reliable backend syst
 
 ### GitHub Statistics
 
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Yash-01907&show_icons=true&hide_border=true&theme=transparent" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yash-01907&layout=compact&hide_border=true&theme=transparent" height="165" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Yash-01907&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yash-01907&layout=compact&theme=transparent&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Yash-01907&theme=transparent&hide_border=true" />
 </p>
 
 ---
